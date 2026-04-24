@@ -64,7 +64,6 @@ export function ActivityBar({
         height={bh}
         rx={4}
         fill={fill}
-        title={activity.label}
         opacity={isDragging ? 0.2 : (isSelected || isHovered) ? 1 : 0.82}
         style={{ filter: isHovered && !isSelected ? 'brightness(1.15)' : undefined }}
       />
