@@ -691,7 +691,7 @@ export default function Canvas() {
         ref={svgRef}
         width={dimensions.width}
         height={dimensions.height}
-        style={{ display: 'block' }}
+        style={{ display: 'block', cursor: activeTool === 'pan' ? (isPanning ? 'grabbing' : 'grab') : 'default' }}
         onMouseDown={handleMouseDown}
         onMouseMove={handleMouseMove}
         onMouseUp={handleMouseUp}
