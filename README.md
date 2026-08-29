@@ -57,6 +57,16 @@ Outputs to `dist/`. Push to `main` and GitHub Actions deploys to Pages automatic
 
 ---
 
+## How this was built
+
+There are no mocks for this project. No Figma file, no wireframes, no sketches. The prototype was the design surface from the start.
+
+The closest thing to a spec is `CLAUDE.md`, a context document in the repo root. It describes the product concept, the coordinate system, the interaction model, the row layout rules, and the styling conventions. It exists so that Claude Code can resume work accurately on a different machine or instance without re-deriving decisions that were already made. Every architectural choice documented there was settled before implementation, not discovered during it.
+
+Visual styling came after the interaction concepts were working. The color system, dark mode, and animation details were layered in once the core behavior felt right.
+
+When interaction questions came up, the approach was to look at established patterns rather than draw options. The results either fed directly into the design or prompted a different direction.
+
 ## Limitations
 
 This is a personal experiment — built to explore an interaction idea, not a polished product or a formal case study.
